@@ -1,2 +1,5 @@
-Here are some interesting Kumir2 code samples to be put out.
+Интересные примеры программ на языке Kumir.  
+Ввиду того, что язык разметки Markdown незнаком с языком Kumir, отступы делаются вручную, двумя пробелами.  
+
+[[AplusB]]
  
