@@ -4,5 +4,6 @@
 [[AplusB]]  
 [[SameDigits]]  
 [[Factorial 1]]  
+[[INTEST]]  
 
  
