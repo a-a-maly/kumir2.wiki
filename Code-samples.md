@@ -5,5 +5,6 @@
 [[SameDigits]]  
 [[Factorial 1]]  
 [[INTEST]]  
+[[ToLower]]  
 
  
